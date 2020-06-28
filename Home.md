@@ -31,4 +31,4 @@ Every hour, it scans your League of Legends folder to see if a new version is pr
 
 Watching an old replay is simple too. You just select the file you want to watch and it will automatically detect and restore the necessary League patch and launch the game.
 
-If you're still here, check out our [Installation](1.-Installation) page to start using it today!
+If you're still here, check out our [Installation](Installation) page to start using it today!
