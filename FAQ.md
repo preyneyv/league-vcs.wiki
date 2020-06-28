@@ -20,3 +20,12 @@ However, if you're still not convinced, I totally get it.
 No. League VCS is particularly designed to be as efficient as possible. In addition, we tell Windows to treat the app with the lowest possible priority (basically, "do everything else, then do this"). I personally have not experienced any dips in FPS or responsiveness of my computer. 
 
 However, if you still experience a dip in performance for whatever reason, you can simply exit League VCS and reopen it once you're done. It will pick up where it left off.
+
+### Things broke. What do I do?
+
+The first step would be to [open a new issue on GitHub](https://github.com/preyneyv/league-vcs/issues/new) with information about
+
+- what you were doing when it broke
+- what exactly "broke"
+
+as well as the log file. You can find the log file under `{League VCS folder}\logs\{date-and-time}.log`. It's probably the most recent logfile that you need.
