@@ -4,7 +4,7 @@
 2. Extract it anywhere you'll remember (I recommend something like `C:\Users\preyneyv\League VCS`).
 3. Launch `League VCS.exe` and complete the configuration.
 
-   [[https://github.com/preyneyv/league-vcs/blob/master/wiki/initial-config.png|alt=Initial config screen]]
+   [[https://github.com/preyneyv/league-vcs/blob/master/images/initial-config.png|alt=Initial config screenshot]]
 
    - *Where is your game installation?*  
      This path is where the application will occasionally check for game updates. The path is normally `C:\Riot Games\League of Legends\Game\League of Legends.exe`, unless you changed that when you installed League.
@@ -39,6 +39,7 @@ The application will automatically scan for new patches once at startup, and onc
 
 ## View Saved Patches
 You can pull up the list of saved patches, and even delete or export them.
+[[https://github.com/preyneyv/league-vcs/blob/master/images/patch-list.png|alt=Patch List screenshot]]
 - Right-click the system tray icon.
 - Click "Settings".
 - In the popup window, select the "Patches" tab.
