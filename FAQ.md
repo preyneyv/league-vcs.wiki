@@ -23,9 +23,9 @@ However, if you still experience a dip in performance for whatever reason, you c
 
 ### Things broke. What do I do?
 
-The first step would be to [open a new issue on GitHub](https://github.com/preyneyv/league-vcs/issues/new) with information about
+The first step would be to [open a new issue on GitHub](https://github.com/preyneyv/league-vcs/issues/new) with information about:
 
-- what you were doing when it broke
-- what exactly "broke"
+- What you were doing when it broke.
+- What exactly "broke".
 
 as well as the log file. You can find the log file under `{League VCS folder}\logs\{date-and-time}.log`. It's probably the most recent logfile that you need.
