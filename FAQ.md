@@ -3,7 +3,7 @@
 While I cannot guarantee anything, I'm willing to say *no*. There are several reasons for this:
 
 - League VCS does not modify any game files whatsoever. You can think of it as a slightly more complicated auto-file-copier. The only actions it performs on your installation are
-  1. Read game version from `League of Legends.exe`
+  1. Read the patch version from `League of Legends.exe`
   2. Copy new files to another folder.
 - Riot has put out their stance on third-party applications on [this support page](https://support-leagueoflegends.riotgames.com/hc/en-us/articles/225266848-Third-Party-Applications).
 
