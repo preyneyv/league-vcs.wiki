@@ -16,7 +16,7 @@ This project started from my frustration of the Replay system in League of Legen
    > 6. Apply and OK
    > 7. Double click the LoL shortcut to launch the replay!
    
-   That's not all that fun, especially for the coach community, who have to do it over and over again for hundreds of replays.
+   That's not all that fun, especially for the coaching community, who have to do it over and over again for hundreds of replays.
 2. In order to watch a League of Legends replay, you need to have that exact patch installed on your computer. One way people get around this is keeping backups of old League versions before each patch, but that's annoying to do, and it eats up space super quickly.
 
 Another source of inspiration is the excellent [ROFLPlayer](https://github.com/leeanchu/ROFL-Player), which gives you information about a replay file without needing to open the game.
