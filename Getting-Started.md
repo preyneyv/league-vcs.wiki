@@ -38,8 +38,12 @@ The application will automatically scan for new patches once at startup, and onc
 *Note*: You cannot start a new scan while one is already in progress.
 
 ## View Saved Patches
+
 You can pull up the list of saved patches, and even delete or export them.
-[[https://github.com/preyneyv/league-vcs/blob/master/images/patch-list.png|alt=Patch List screenshot]]
+
 - Right-click the system tray icon.
 - Click "Settings".
 - In the popup window, select the "Patches" tab.
+
+[[https://github.com/preyneyv/league-vcs/blob/master/images/patch-list.png|alt=Patch List screenshot]]
+
