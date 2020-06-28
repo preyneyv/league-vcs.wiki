@@ -21,6 +21,12 @@ No. League VCS is particularly designed to be as efficient as possible. In addit
 
 However, if you still experience a dip in performance for whatever reason, you can simply exit League VCS and reopen it once you're done. It will pick up where it left off.
 
+### Does it consume ridiculous amounts of storage space?
+
+Yes and no. Yes, it does preserve every League of Legends version to ever exist, which does take up quite some storage. However, it does this intelligently. It doesn't just copy your entire installation every single patch. That's wasteful, but there really was no alternative if you were copying the folder. This goes through every file and determines whether it already has a copy. A case this might happen is if Wukong gets nerfed, but Cassiopeia remains unchanged. The game files relating to Cassiopeia, therefore, are identical to those from the previous patch.
+
+The app recognizes this and doesn't make a second copy of the same data. You can read more about the [inner workings here].(How-It-Works)
+
 ### Things broke. What do I do?
 
 The first step would be to [open a new issue on GitHub](https://github.com/preyneyv/league-vcs/issues/new) with information about:
