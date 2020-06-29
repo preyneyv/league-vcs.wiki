@@ -25,7 +25,7 @@ However, if you still experience a dip in performance for whatever reason, you c
 
 Yes and no. Yes, it does preserve every League of Legends version to ever exist, which does take up quite some storage. However, it does this intelligently. It doesn't just copy your entire installation every single patch. That's wasteful, but there really was no alternative if you were copying the folder. This goes through every file and determines whether it already has a copy. A case this might happen is if Wukong gets nerfed, but Cassiopeia remains unchanged. The game files relating to Cassiopeia, therefore, are identical to those from the previous patch.
 
-The app recognizes this and doesn't make a second copy of the same data. You can read more about the [inner workings here].(How-It-Works)
+The app recognizes this and doesn't make a second copy of the same data. You can read more about the [inner workings here](How-It-Works).
 
 ### Things broke. What do I do?
 
