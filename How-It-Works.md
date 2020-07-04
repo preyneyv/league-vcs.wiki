@@ -28,7 +28,7 @@ When you launch a replay, League VCS needs to determine the patch that the repla
 
 
 ## The Repository
-This is the part that stores old game versions on your filesystem.
+This is the part that stores old game versions on your filesystem. League VCS uses an entirely custom version-control system written specifically for the purpose of storing large files.
 
 Naturally, I can't naively store all the files every patch, since a League of Legends installation is HUGE (about 8GB). Storing each file every patch becomes 8GB per patch, which is extremely expensive (storage-wise) for your average Joe. I explored using something like Git to preserve old League versions, but it didn't work too well, since Git is primarily designed as a text-file version control system, and it took really long to add a patch to its index, even with an extension like Git LFS. I decided to write my own.
 
