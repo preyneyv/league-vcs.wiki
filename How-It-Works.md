@@ -11,7 +11,7 @@ This is the part that handles everything specific to League of Legends, like lau
 League VCS auto-starts on login and sits in your system tray throughout your computer's uptime. Every hour, it does the following for each registered game directory:
 
 - Find `League of Legends.exe`
-- Read the version string from the game executable's metadata. [(game.py, L23-26)](https://github.com/preyneyv/league-vcs/blob/master/league_vcs/parsers/game.py#L23-L26)  
+- Read the version string from the game executable's metadata. ([game.py, L23-26](https://github.com/preyneyv/league-vcs/blob/master/league_vcs/parsers/game.py#L23-L26))  
   (You can read this too, under `Right-click` > `Properties` > `Details` > `File version`)
 - Check if the version already exists in our list of stored versions.
   - If yes, do nothing.
@@ -19,7 +19,7 @@ League VCS auto-starts on login and sits in your system tray throughout your com
 
 ### Launch Replays
 When you launch a replay, League VCS needs to determine the patch that the replay came from, then launch the corresponding executable from the repository.
-- Read the game version from the `.rofl` file. [(rofl.py, L22-24)](https://github.com/preyneyv/league-vcs/blob/master/league_vcs/parsers/rofl.py#L22-L24)
+- Read the game version from the `.rofl` file. ([rofl.py, L22-24](https://github.com/preyneyv/league-vcs/blob/master/league_vcs/parsers/rofl.py#L22-L24))
 - Check if we have the required game version in our repository.
   - If yes,
     - Ask the repository to restore that version.
